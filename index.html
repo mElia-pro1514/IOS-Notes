@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IOS - NOTES </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="grid-bg"></div>
+    <div id="world-container">
+        <div id="world">
+            <div id="board"></div>
+        </div>
+    </div>
+
+    <div class="controls-left">
+        <button class="btn-ui" onclick="adjustZoom(0.1)">+</button>
+        <button class="btn-ui" onclick="adjustZoom(-0.1)">-</button>
+        <button class="btn-ui" onclick="resetView()">⟲</button>
+    </div>
+
+    <div class="fab-group">
+
+
+
+        <button class="fab-main whatsapp-btn" onclick="createNote()">
+    <i class="fa-solid fa-plus"></i>
+    <span id="noteCounter" class="note-counter">0</span>
+</button>
+
+
+
+        <button class="fab-sub inf" style="background:#34c759">
+            <i class="fa-solid fa-info"></i>
+
+            <div class="info-box">
+                • Drag a note form it head to move<br>
+                • Tap notes and Drag in phone<br>
+                • Use 2 finger for zoom in phone<br>
+                • Resize from corners<br>
+                • CTRL + Z → Undo<br>
+                • CTRL + L → Align notes<br>
+            </div>
+        </button>
+        <button class="fab-sub" style="background:#ff3b30 ; font-size: 16px;" onclick="deleteAll()"><i
+                class="fa-solid fa-trash"></i> </button>
+    </div>
+
+   <script src="script.js"></script>
+</body>
+
+</html>
